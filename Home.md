@@ -1,3 +1,2 @@
-[Video de demo](https://www.youtube.com/watch?v=Ss2FSmt0GRI)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Ss2FSmt0GRI" frameborder="0" allowfullscreen></iframe>
+[![Resultat](https://img.youtube.com/vi/Ss2FSmt0GRI/0.jpg)](https://www.youtube.com/watch?v=Ss2FSmt0GRI)
